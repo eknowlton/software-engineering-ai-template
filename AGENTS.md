@@ -25,7 +25,7 @@ Instructions and guardrails for AI coding agents working in this repository.
 ## Agent Workflow
 
 1. **Read context first:** Check `docs/SPEC.md`, `docs/ARCHITECTURE.md`, and `docs/TASKS.md` before writing code.
-2. **Read coding conventions next:** Check `CODING_CONVENTIONS.md` before writing any code, and refer back to this when adding or implementing another feature.
+2. **Read coding conventions next:** Check `docs/CODING_CONVENTIONS.md` before writing any code, and refer back to this when adding or implementing another feature.
 3. **Work incrementally**: Make one small change at a time, and verify that specific code, before making more changes.
 4. **Verify every change:** Run tests, linter, and build commands after edits.
 5. **Update docs:** Keep `docs/ARCHITECTURE.md` in sync with what was built.
